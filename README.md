@@ -7,8 +7,7 @@ UPI payments can stop before a transaction even begins: the phone has a cellular
 
 No Flowpay account. No wallet to top up. **No mobile data or Wi-Fi needed to pay.** Just one bar of cellular signal to get started.
 
-**[Build the app](#build-from-source)** &nbsp; · &nbsp; [How it works](#what-it-does) &nbsp; · &nbsp; [Read the code](#reading-the-code) &nbsp; · &nbsp; [Website](https://www.flowpayup.com/)
-
+**[Build the app](#build-from-source)** &nbsp; · &nbsp; [How it works](#what-it-does) &nbsp; · &nbsp; [Read the code](#reading-the-code) &nbsp; · &nbsp; 
 <p align="center">
   <img src="docs/readme/home-rounded.png" width="300" alt="Flowpay home screen in red and black, with payment shortcuts and recent payments">
 </p>
